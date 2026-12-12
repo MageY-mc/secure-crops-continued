@@ -1,0 +1,9 @@
+{
+  "gamerule.category.secure_crops.gamerule_category": "Secure Crops",
+  "gamerule.secure_crops.secure_farmland_and_crops": "Secure Farmland and Crops",
+  "gamerule.secure_crops.secure_farmland_and_crops.description": "If farmland has crops, secure farmland and crops from trampling",
+  "gamerule.secure_crops.secure_farmland_break_crops": "Secure Farmland but break Crops",
+  "gamerule.secure_crops.secure_farmland_break_crops.description": "If farmland has crops, keep farmland intact while trampling the crop",
+  "gamerule.secure_crops.secure_farmland_if_empty": "Secure Farmland if empty",
+  "gamerule.secure_crops.secure_farmland_if_empty.description": "If farmland is empty, prevent trampling it back to dirt"
+}

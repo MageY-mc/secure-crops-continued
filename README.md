@@ -1,20 +1,15 @@
-Features
---------
-This small vanilla mod prevents crops or farmland from being trampled by mobs and players. Three new gamerules are added.
+# Secure Crops (Continued)
 
-| Gamerule                  | Default value |
-| ------------------------- | ------------- |
-| secureFarmlandAndCrops    | false         |
-| secureFarmlandBreakCrops  | false         |
-| secureFarmlandIfEmpty     | false         |
+Unofficial community continuation of [zekk051/secure-crops](https://github.com/zekk051/secure-crops) for **Minecraft 26.3 / 26.4** (Java 25), supporting **Fabric** and **NeoForge** with zero third-party dependencies.
 
+See [CURSEFORGE.md](CURSEFORGE.md) for gamerule documentation and usage.
 
-Multiplayer
------------
-The mod is only required on the server side, players don't need to have it installed.
+## Build
 
+```bash
+./gradlew clean build
+```
 
-How to install
---------------
-Download the .jar file according to the version you want to play, then drop the .jar into the mods folder.
-Note that for versions before 2.0.0, you must have installed the [Fabric API](https://www.curseforge.com/minecraft/mc-mods/fabric-api/files).
+## License
+
+Released under `CC0-1.0` (see [LICENSE](LICENSE)), preserving the original dedication by **zekk051**.

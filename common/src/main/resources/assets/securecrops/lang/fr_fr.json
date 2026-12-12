@@ -1,0 +1,9 @@
+{
+  "gamerule.category.secure_crops.gamerule_category": "Secure Crops",
+  "gamerule.secure_crops.secure_farmland_and_crops": "Protéger les terres labourées et les cultures",
+  "gamerule.secure_crops.secure_farmland_and_crops.description": "Si la terre est cultivée, protège la terre labourée et les cultures.",
+  "gamerule.secure_crops.secure_farmland_break_crops": "Piétiner les cultures",
+  "gamerule.secure_crops.secure_farmland_break_crops.description": "Si la terre est cultivée, protège la terre labourée mais détruit les cultures.",
+  "gamerule.secure_crops.secure_farmland_if_empty": "Protéger les terres labourées vides",
+  "gamerule.secure_crops.secure_farmland_if_empty.description": "Protège la terre labourée, même si elle n'est pas cultivée."
+}

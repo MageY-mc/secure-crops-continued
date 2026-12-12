@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "securecrops",
+  "version": "${version}",
+  "name": "Secure Crops (Continued)",
+  "description": "Unofficial Minecraft 26.3/26.4 continuation of Secure Crops (Fabric & NeoForge). Adds configurable gamerules to prevent players and mobs from trampling farmland and crops.",
+  "authors": [
+    "zekk051",
+    "YuMageMC (Community Continuation)"
+  ],
+  "contact": {
+    "homepage": "https://github.com/MageY-mc/secure-crops-continued",
+    "sources": "https://github.com/MageY-mc/secure-crops-continued",
+    "issues": "https://github.com/MageY-mc/secure-crops-continued/issues"
+  },
+  "license": "CC0-1.0",
+  "icon": "assets/securecrops/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "net.zekk051.fabric.SecureCropsFabric"
+    ]
+  },
+  "mixins": [
+    "securecrops.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.0",
+    "minecraft": ">=26.3",
+    "java": ">=25"
+  }
+}
